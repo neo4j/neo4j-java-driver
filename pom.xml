@@ -34,7 +34,7 @@
     <!-- Please note that when updating this dependency -->
     <!-- (i.e. due to a security vulnerability or bug) that the -->
     <!-- corresponding server dependency also needs updating.-->
-    <netty-bom.version>4.1.140.Final</netty-bom.version>
+    <netty-bom.version>4.1.142.Final</netty-bom.version>
     <!-- Please note that when updating this dependency -->
     <!-- (i.e. due to a security vulnerability or bug) that the -->
     <!-- corresponding server dependency also needs updating.-->
@@ -43,17 +43,17 @@
     <slf4j-api.version>1.7.36</slf4j-api.version>
     <hamcrest-junit.version>2.0.0.0</hamcrest-junit.version>
     <mockito-core.version>4.11.0</mockito-core.version>
-    <junit.version>5.14.4</junit.version>
+    <junit.version>5.14.5</junit.version>
     <testng-engine.version>1.1.0</testng-engine.version>
     <jarchivelib.version>1.2.0</jarchivelib.version>
-    <bouncycastle-jdk18on.version>1.86</bouncycastle-jdk18on.version>
+    <bouncycastle-jdk18on.version>1.87</bouncycastle-jdk18on.version>
     <logback-classic.version>1.2.13</logback-classic.version>
-    <jackson.version>2.22.4</jackson.version>
+    <jackson.version>2.23.0</jackson.version>
     <lombok.version>1.18.48</lombok.version>
-    <svm.version>21.3.20.0.3</svm.version>
-    <micrometer.version>1.17.2</micrometer.version>
+    <svm.version>21.3.20.1</svm.version>
+    <micrometer.version>1.18.0</micrometer.version>
     <testcontainers.version>1.21.4</testcontainers.version>
-    <spotless-maven-plugin.version>3.11.0</spotless-maven-plugin.version>
+    <spotless-maven-plugin.version>3.12.0</spotless-maven-plugin.version>
     <!-- temporary until palantir-java-format is updated to work on Java 27 -->
     <spotless.check.skip>true</spotless.check.skip>
     <build-resources.version>4.4.48</build-resources.version>
